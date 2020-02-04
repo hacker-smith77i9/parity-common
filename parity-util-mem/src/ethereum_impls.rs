@@ -17,6 +17,6 @@
 //! Implementation of `MallocSize` for common ethereum types: fixed hashes
 //! and uints.
 
-use ethereum_types::{Bloom, H128, H160, H256, H264, H32, H512, H520, H64, U128, U256, U512, U64};
+use ethereum_types::{Bloom, H128, H264, H32, H520, H64, U64};
 
-malloc_size_of_is_0!(U64, U128, U256, U512, H32, H64, H128, H160, H256, H264, H512, H520, Bloom);
+malloc_size_of_is_0!(U64, H32, H64, H128, H264, H520, Bloom);
